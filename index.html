@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="mai-logo.jpg" type="image/jpg" />
+    <title>MaiSa Code</title>
+    <meta
+      name="description"
+      content="MaiSa dibuat untuk komunikasi menggunakan kode yang tidak bisa dibaca manusia langsung"
+    />
+    <meta
+      name="keywords"
+      content="MaiSa, kode, enkripsi, dekripsi, komunikasi, pesan rahasia"
+    />
+    <meta name="author" content="Naufal AY" />
+    <meta property="og:title" content="MaiSa Code" />
+    <meta
+      property="og:description"
+      content="MaiSa dibuat untuk komunikasi menggunakan kode yang tidak bisa dibaca manusia langsung"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://maisa-code.vercel.app/" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>MaiSa Code</h1>
+      <p>
+        MaiSa dibuat untuk komunikasi menggunakan kode yang tidak bisa dibaca
+        manusia langsung
+      </p>
+
+      <div class="label">Input</div>
+      <textarea id="input" oninput="autoProcess()"></textarea>
+
+      <div class="buttons">
+        <button class="copy" onclick="copyOutput()">Salin</button>
+        <button class="clear" onclick="clearAll()">Clear</button>
+      </div>
+
+      <div class="label">Output</div>
+      <textarea id="output" readonly></textarea>
+    </div>
+
+    <script src="script.js">
+    </script>
+  </body>
+</html>
