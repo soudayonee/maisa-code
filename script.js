@@ -69,7 +69,7 @@ function encode(text) {
   let res = [];
   for (let c of text) {
     if (c === " ") {
-      res.push("sasa");
+      res.push("");
       continue;
     }
     let upper = c === c.toUpperCase() && /[A-Z]/.test(c);
